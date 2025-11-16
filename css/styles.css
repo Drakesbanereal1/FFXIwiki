@@ -1,0 +1,73 @@
+/* Basic FFXIwiki dark theme */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #101018;
+  color: #f0f0f0;
+}
+
+header {
+  background: linear-gradient(90deg, #151530, #1e2240);
+  padding: 10px 20px;
+  border-bottom: 2px solid #333a66;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+nav a {
+  color: #8fd3ff;
+  margin-left: 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+section {
+  margin-bottom: 24px;
+}
+
+.intro p {
+  line-height: 1.5;
+}
+
+.featured ul {
+  list-style: square;
+  padding-left: 20px;
+}
+
+.featured a {
+  color: #ffd26f;
+}
+
+.featured a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #151530;
+  border-top: 2px solid #333a66;
+  text-align: center;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  margin-top: 30px;
+}
